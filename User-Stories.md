@@ -3,6 +3,8 @@
 - Staff member or student wishing to find seminars which fit around their timetable
 - Someone outside of the University looking to find a seminar
 
+## Stories
+
 “As a [persona], I [want to], [so that].”
 
 ### Story 1
