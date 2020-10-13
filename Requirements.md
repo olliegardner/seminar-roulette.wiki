@@ -5,6 +5,7 @@
 - Link into Microsoft Exchange calendar to check availability
 - Systems needs to have the ability to scale so that it can be used by the wider university community
 - Students should be able to use the system as well as staff
+- Integration with Shibboleth - the university's single sign on system
 
 ## Non-Functional Requirements
 - Option to link to more calendars e.g. Google, iCloud, etc
