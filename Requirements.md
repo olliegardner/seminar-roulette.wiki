@@ -6,6 +6,7 @@
 - Systems needs to have the ability to scale so that it can be used by the wider university community
 - Students should be able to use the system as well as staff
 - Integration with Shibboleth - the university's single sign on system
+- Ability to use the system anonymously
 - Ability to find seminars within a timeframe e.g. today, tomorrow, this week, etc
 - Needs to be fun and easy to use as staff members don't have time to trawl through lists of seminars
 
