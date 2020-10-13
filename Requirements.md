@@ -14,3 +14,4 @@
 - Extend functionality to people outside of the University of Glasgow
 - Extend to more event data streams e.g. meetup
 - Machine learning/recommendation system
+- If a seminar is held remotely, automatically open the link to the seminar
