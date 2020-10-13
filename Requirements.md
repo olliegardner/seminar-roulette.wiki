@@ -1,0 +1,12 @@
+## Functional Requirements
+- Event stream from Samoa (https://samoa.dcs.gla.ac.uk/events/) and EventBrite
+- Suggest seminars which a person might like to attend based off what they like and which seminars they have attended before
+- "I'm Feeling Lucky!" feature so that a person can have seminars suggested to them at random 
+- Link into Microsoft Exchange calendar to check availability
+- Systems needs to have the ability to scale so that it can be used by the wider university community
+
+## Non-Functional Requirements
+- Option to link to more calendars e.g. Google, iCloud, etc
+- Extend functionality to people outside of the University
+- Extend to more event data streams e.g. meetup
+- Machine learning/recommendation system
