@@ -4,9 +4,10 @@
 - "I'm Feeling Lucky!" feature so that a person can have seminars suggested to them at random 
 - Link into Microsoft Exchange calendar to check availability
 - Systems needs to have the ability to scale so that it can be used by the wider university community
+- Students should be able to use the system as well as staff
 
 ## Non-Functional Requirements
 - Option to link to more calendars e.g. Google, iCloud, etc
-- Extend functionality to people outside of the University
+- Extend functionality to people outside of the University of Glasgow
 - Extend to more event data streams e.g. meetup
 - Machine learning/recommendation system
