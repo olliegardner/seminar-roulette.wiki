@@ -18,3 +18,4 @@
 - If a seminar is held remotely, automatically open the link to the seminar
 - Once a seminar has been suggested to a user, have the option for the user to add it to their calendar
 - Notifications to remind the user before a seminar starts
+- Serendipity slider so that the user can choose how random the suggestion of seminars is
