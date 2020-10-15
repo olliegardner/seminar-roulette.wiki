@@ -1,4 +1,4 @@
-“As a [persona], I [want to], [so that].”
+User stories are in the format “As a [persona], I [want to], [so that].”
 
 #### Story 1
 <!--As a staff member, I want to be able to find the seminars which I like and that fit around my timetable, so that I can attend seminars which I might not have thought about attending before.-->
