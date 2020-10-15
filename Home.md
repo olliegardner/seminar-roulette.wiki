@@ -13,3 +13,7 @@ Welcome to the Seminar Roulette wiki!
 * [Wireframes](https://github.com/olliegardner/seminar-roulette/wiki/Wireframes)
 
 ### Other Documents 📃
+* [Meeting Minutes](https://github.com/olliegardner/seminar-roulette/tree/master/meetings)
+* [Plan](https://github.com/olliegardner/seminar-roulette/blob/master/plan.md)
+* [Status Reports](https://github.com/olliegardner/seminar-roulette/tree/master/status-reports)
+* [Timelog](https://github.com/olliegardner/seminar-roulette/blob/master/timelog.md)
