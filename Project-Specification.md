@@ -1,4 +1,4 @@
-# Seminar Roulette
+## Seminar Roulette
 
 Every week, tens (if not hundreds) of research seminars take place at Glasgow University. I try to get along to a few of these, but I don't always have time to look for the most interesting events to attend. Sometimes I don't even know whether a seminar will be fun or not, so I just give it a miss. Another complication is that my diary schedule changes every week so I can't always make regular seminar times.
 This project involves ingesting data from seminar RSS feeds and other sources to determine what's happening at the University, then suggesting seminars that I might like to attend - based on my diary availability combined with some element of randomness.
