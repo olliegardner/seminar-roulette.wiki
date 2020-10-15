@@ -19,3 +19,7 @@
 * Strathclyde University
   * https://www.sbs.strath.ac.uk/feeds/listseminars.aspx
   * https://www.strath.ac.uk/humanities/psychologicalscienceshealth/psychology/psychologyseminarseries/
+* Royal Statistical Society
+  * https://rss.org.uk/training-events/events/
+* British Computer Society
+  * https://www.bcs.org/events/
