@@ -13,6 +13,7 @@
   * https://twitter.com/uofglasgow?lang=en
 
 ## External Events
+
 * Meetup
   * https://www.meetup.com/AWS-Cloud-DevOps-Glpbal-Network/events/273272870/
 * Strathclyde University
