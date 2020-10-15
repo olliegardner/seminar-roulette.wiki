@@ -1,3 +1,5 @@
+## Internal Events
+
 * Samoa Events
   * https://samoa.dcs.gla.ac.uk/events/
   * Samoa imports events from several external sources: Maths&Stats, Psychology, Social Sciences, The Data Lab, SICSA among others
@@ -8,3 +10,11 @@
   * https://www.gla.ac.uk/schools/mathematicsstatistics/events/seminars/
 * Mailing lists / Internal Communications
 * Twitter
+  * https://twitter.com/uofglasgow?lang=en
+
+## External Events
+* Meetup
+  * https://www.meetup.com/AWS-Cloud-DevOps-Glpbal-Network/events/273272870/
+* Strathclyde University
+  * https://www.sbs.strath.ac.uk/feeds/listseminars.aspx
+  * https://www.strath.ac.uk/humanities/psychologicalscienceshealth/psychology/psychologyseminarseries/
