@@ -9,6 +9,7 @@
 * University of Glasgow website
   * https://www.gla.ac.uk/events/listings/
   * https://www.gla.ac.uk/schools/mathematicsstatistics/events/seminars/
+  * http://www.glazgodiscoverycentre.co.uk/researchinstitutes/cancersciences/events/
 * Mailing lists / Internal Communications
 * Twitter
   * https://twitter.com/uofglasgow?lang=en
@@ -26,3 +27,5 @@
   * https://rss.org.uk/training-events/events/
 * British Computer Society
   * https://www.bcs.org/events/
+* 10times
+  * https://10times.com/glasgow-uk/conferences
