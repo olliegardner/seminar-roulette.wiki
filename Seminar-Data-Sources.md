@@ -11,6 +11,8 @@
 * Mailing lists / Internal Communications
 * Twitter
   * https://twitter.com/uofglasgow?lang=en
+* Yammer (?)
+  * https://www.yammer.com/glasgow.ac.uk/#/home
 
 ## External Events
 
