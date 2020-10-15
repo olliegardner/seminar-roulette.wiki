@@ -5,6 +5,7 @@
   * Samoa imports events from several external sources: Maths&Stats, Psychology, Social Sciences, The Data Lab, SICSA among others
 * EventBrite
   * https://www.eventbrite.co.uk/e/quantum-enhanced-imaging-lidar-and-gravity-imaging-tickets-124575971083
+  * https://www.eventbrite.co.uk/d/united-kingdom--glasgow/seminars/
 * University of Glasgow website
   * https://www.gla.ac.uk/events/listings/
   * https://www.gla.ac.uk/schools/mathematicsstatistics/events/seminars/
