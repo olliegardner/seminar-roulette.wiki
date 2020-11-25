@@ -17,3 +17,4 @@ Welcome to the Seminar Roulette wiki!
 * [Plan](https://github.com/olliegardner/seminar-roulette/blob/master/plan.md)
 * [Status Reports](https://github.com/olliegardner/seminar-roulette/tree/master/status-reports)
 * [Timelog](https://github.com/olliegardner/seminar-roulette/blob/master/timelog.md)
+* [Backup Scripts](https://github.com/olliegardner/seminar-roulette/wiki/Backup-Scripts)
