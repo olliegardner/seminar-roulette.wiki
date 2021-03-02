@@ -8,7 +8,6 @@ Welcome to the Seminar Roulette wiki!
 * [Project Specification](https://github.com/olliegardner/seminar-roulette/wiki/Project-Specification)
 * [Requirements](https://github.com/olliegardner/seminar-roulette/wiki/Requirements)
 * [Seminar Data Sources](https://github.com/olliegardner/seminar-roulette/wiki/Seminar-Data-Sources)
-* [System Architecture](https://github.com/olliegardner/seminar-roulette/wiki/System-Architecture)
 * [User Stories](https://github.com/olliegardner/seminar-roulette/wiki/User-Stories)
 
 ### Other Documents 📝
