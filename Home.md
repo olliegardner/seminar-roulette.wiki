@@ -10,7 +10,6 @@ Welcome to the Seminar Roulette wiki!
 * [Seminar Data Sources](https://github.com/olliegardner/seminar-roulette/wiki/Seminar-Data-Sources)
 * [System Architecture](https://github.com/olliegardner/seminar-roulette/wiki/System-Architecture)
 * [User Stories](https://github.com/olliegardner/seminar-roulette/wiki/User-Stories)
-* [Wireframes](https://github.com/olliegardner/seminar-roulette/wiki/Wireframes)
 
 ### Other Documents 📝
 * [Meeting Minutes](https://github.com/olliegardner/seminar-roulette/tree/master/meetings)
